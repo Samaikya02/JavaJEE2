@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      background-color: #ffffff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      background-color: #7c69d4;
+      width: 700px;
+      margin: auto;
+      padding: 20px;
+      color: white;
+    }
+
+    label {
+      display: inline-block;
+      width: 150px;
+      margin-bottom: 10px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    select,
+    textarea {
+      width: 200px;
+      padding: 5px;
+      margin-bottom: 10px;
+    }
+
+    textarea {
+      width: 300px;
+      height: 60px;
+    }
+
+    table {
+      width: 100%;
+      margin-top: 10px;
+      border-collapse: collapse;
+    }
+
+    td, th {
+      padding: 5px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      padding: 8px 20px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+<div style="display: flex;">
+  <div width="50%">
+    <fieldset>
+    <legend>Student Registration Form</legend>
+    
+    <form>
+      <label>First Name:</label>
+      <input type="text" maxlength="30" /><br />
+
+      <label>Last Name:</label>
+      <input type="text" maxlength="30" /><br />
+
+      <label>Date of Birth:</label>
+      <select><option>Day</option></select>
+      <select><option>Month</option></select>
+      <select><option>Year</option></select><br />
+
+      <label>Email ID:</label>
+      <input type="email" /><br />
+
+      <label>Mobile Number:</label>
+      <input type="text" maxlength="10" /><br />
+
+      <label>Gender:</label>
+      <input type="radio" name="gender" /> Male
+      <input type="radio" name="gender" /> Female<br />
+
+      <label>Address:</label><br />
+      <textarea></textarea><br />
+
+      <label>City:</label>
+      <input type="text" maxlength="30" /><br />
+
+      <label>Pin Code:</label>
+      <input type="text" maxlength="6" /><br />
+
+      <label>State:</label>
+      <input type="text" maxlength="30" /><br />
+
+      <label>Country:</label>
+      <input type="text" value="India" readonly /><br />
+
+      <label>Hobbies:</label>
+      <input type="checkbox" /> Drawing
+      <input type="checkbox" /> Singing
+      <input type="checkbox" /> Dancing
+      <input type="checkbox" /> Sketching
+      <input type="checkbox" /> Others
+      <input type="text" /><br />
+
+      <label>Qualification:</label><br />
+      <table border="1">
+        <tr>
+          <th>Sl.No.</th>
+          <th>Examination</th>
+          <th>Board</th>
+          <th>Percentage</th>
+          <th>Year of Passing</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Class X</td>
+          <td><input type="text" maxlength="10" /></td>
+          <td><input type="text" maxlength="5" /></td>
+          <td><input type="text" maxlength="4" /></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Class XII</td>
+          <td><input type="text" maxlength="10" /></td>
+          <td><input type="text" maxlength="5" /></td>
+          <td><input type="text" maxlength="4" /></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Graduation</td>
+          <td><input type="text" maxlength="10" /></td>
+          <td><input type="text" maxlength="5" /></td>
+          <td><input type="text" maxlength="4" /></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Masters</td>
+          <td><input type="text" maxlength="10" /></td>
+          <td><input type="text" maxlength="5" /></td>
+          <td><input type="text" maxlength="4" /></td>
+        </tr>
+      </table>
+
+      <br />
+      <label>Courses Applied For:</label>
+      <input type="radio" name="course" /> BCA
+      <input type="radio" name="course" /> B.Com
+      <input type="radio" name="course" /> B.Sc
+      <input type="radio" name="course" /> B.A<br />
+
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+    </form>
+    
+  </div>
+</fieldset>
+  <div width="50%">
+      <fieldset>
+          <legend>Student Login Form</legend>
+    <form action="#" method="post">
+
+      <label for="username">Username:</label>
+      <input type="text" id="username" required>
+      <p class="input-error">Enter your username!</p>
+      
+      <label for="password">Password:</label>
+      <input type="password" id="password" required>
+      <p class="input-error">Enter your password!</p>
+      
+      <a href="#">No Account? Register Here.</a><br><br>
+      
+      <button type="submit">Login</button>
+    </form>
+    </fieldset>
+  </div>
+  </div>
+</body>
+</html>
